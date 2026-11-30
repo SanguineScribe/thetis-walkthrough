@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Thetis: A Walkthrough</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Pixelify+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
 <style>
 /* Layout: one game screen at a time inside a framed amphora-panel, meander border, bottom bar with BACK / NEXT and a stage tracker.
    Look: black-figure pottery. Black glaze ground, terracotta field, cream slip, bronze trim. Single committed theme. */
@@ -12,13 +12,13 @@
   --glaze:#1a1411; --glaze2:#2a201a; --terra:#a9512c; --terra-d:#7d3a1f;
   --clay:#d8a56f; --slip:#ecdcbb; --bronze:#b98a45; --ink:#1a1411;
   --px:'Press Start 2P',ui-monospace,Menlo,Consolas,monospace;
-  --body:'Pixelify Sans',ui-monospace,Menlo,Consolas,monospace;
+  --body:'Atkinson Hyperlegible',system-ui,'Segoe UI',Arial,sans-serif;
   color-scheme:dark;
 }
 *{box-sizing:border-box}
 html,body{margin:0}
 [hidden]{display:none!important}
-body{background:var(--glaze);color:var(--slip);font-family:var(--body);font-size:23px;line-height:1.5;
+body{background:var(--glaze);color:var(--slip);font-family:var(--body);font-size:21px;line-height:1.55;
   padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px));padding-block:20px 28px;
   image-rendering:pixelated}
 .meander{height:22px;background-repeat:repeat-x;background-size:22px 22px;
